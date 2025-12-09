@@ -6,7 +6,7 @@
 
 # 📃 회의록
 ## 1주차
-- [🩻 기획 피그잼]()
+- [🩻 기획 피그잼](https://www.figma.com/board/BfdZ1fAljY3ztJfFxD0K2B/Untitled?node-id=0-1&p=f&t=Jc1soczBfrGWdu2W-0)
 
 ## 2주차
 
