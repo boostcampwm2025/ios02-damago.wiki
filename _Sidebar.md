@@ -1,5 +1,5 @@
 # 개요
-- [🎙️ 팀 소개]()
+- [🎙️ 팀 소개](https://github.com/boostcampwm2025/ios02-damago/wiki/팀-소개)
 - [⛳️ 팀 목표](https://github.com/boostcampwm2025/ios02-damago/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C)
 - [🤝 팀 협업 가이드](https://github.com/boostcampwm2025/ios02-damago/wiki/%F0%9F%A4%9D-%ED%8C%80-%EC%97%AD%EB%9F%89-%EC%A7%84%EB%8B%A8-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [🖌️ 그라운드 룰](https://github.com/boostcampwm2025/ios02-damago/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
