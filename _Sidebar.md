@@ -1,15 +1,15 @@
 # 개요
 - [🎙️ 팀 소개]()
-- [⛳️ 팀 목표](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C)
-- [🤝 팀 협업 가이드](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/%F0%9F%A4%9D-%ED%8C%80-%EC%97%AD%EB%9F%89-%EC%A7%84%EB%8B%A8-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [🖌️ 그라운드 룰](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+- [⛳️ 팀 목표](https://github.com/boostcampwm2025/ios02-damago/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C)
+- [🤝 팀 협업 가이드](https://github.com/boostcampwm2025/ios02-damago/wiki/%F0%9F%A4%9D-%ED%8C%80-%EC%97%AD%EB%9F%89-%EC%A7%84%EB%8B%A8-%EB%B0%8F-%ED%98%91%EC%97%85-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [🖌️ 그라운드 룰](https://github.com/boostcampwm2025/ios02-damago/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 
 # 📃 회의록
 ## 1주차
 - [🩻 기획 피그잼](https://www.figma.com/board/BfdZ1fAljY3ztJfFxD0K2B/Untitled?node-id=0-1&p=f&t=Jc1soczBfrGWdu2W-0)
-- [1주차 회의 결과_1](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/1주차-회의-결과_1)
-- [1주차 회의 결과_2](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/1주차-회의-결과_2)
-- [1주차 회의 결과_3](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/1주차-회의-결과_3)
+- [1주차 회의 결과_1](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회의-결과_1)
+- [1주차 회의 결과_2](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회의-결과_2)
+- [1주차 회의 결과_3](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회의-결과_3)
 ## 2주차
 
 ## 3주차
@@ -23,7 +23,7 @@
 ## 7주차
 
 # 🛎️ 데일리스크럼
-- [12.09.(화)](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/2025.12.09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [12.09.(화)](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.12.09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
 # 🩺 팀 회고
