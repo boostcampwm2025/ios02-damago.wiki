@@ -7,7 +7,7 @@
 # 📃 회의록
 ## 1주차
 - [🩻 기획 피그잼](https://www.figma.com/board/BfdZ1fAljY3ztJfFxD0K2B/Untitled?node-id=0-1&p=f&t=Jc1soczBfrGWdu2W-0)
-- [1주차 회의 결과_1](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/1주차-회의-결과)
+- [1주차 회의 결과_1](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/1주차-회의-결과_1)
 - [1주차 회의 결과_2]()
 - [1주차 회의 결과_3](https://github.com/boostcampwm2025/ios02-boostcamp/wiki/1주차-회의-결과_3)
 ## 2주차
