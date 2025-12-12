@@ -2,7 +2,7 @@
 
 이름|👑 [하종석](https://www.notion.so/boostcamp-wm/S040_-24fb9dd86abe802fab6bdf9f5ead24ef)|🥸 [박현수](https://www.notion.so/boostcamp-wm/S015_-24fb9dd86abe8000a96ef4f50a888b61)| 🤖 [김재영](https://www.notion.so/boostcamp-wm/S008_-2c3b9dd86abe80a195d5c5c9b999bbbe)|🐶 [박진홍](https://www.notion.so/boostcamp-wm/S012_-24fb9dd86abe8001b757df693b8831e0)
 |---|---|---|---|---|
-|직책|UI·UX Leader|Project Leader||
+|직책|UI·UX Leader|Project Leader|Jaemini|Bom'sDaddy
 |ID|S040|S015|S008|S012
 |아바타|<img width="128" height="256" alt="image" src="https://github.com/user-attachments/assets/0365d328-31e6-4ad0-8473-1c7a5257a985" />|<img width="128" height="256" alt="avatar-c8d72daf-4a7e-4fa6-b229-6b75f4bffd5d d34d93bd-8c84-4e33-82ef-6af49ce970c9 f7064b28-6cc9-470a-b6df-679e42a8d7d3 b93675e3-5f87-44d7-8e97-d2e7d2451df0 20251010T233328Z" src="https://github.com/user-attachments/assets/b66467c5-3fa5-432b-b417-eb9e27aaa6ae" />|<img width="128" height="256" alt="image" src="https://github.com/user-attachments/assets/fb2c5d84-cf99-423c-9c87-9262be127ea2" />|<img width="128" height="256" alt="게더 아바타" src="https://github.com/user-attachments/assets/6123cf6d-e22b-47a7-9b1b-031f19c3cf43" />
 |MBTI|INTJ|ISTP|INFP|INTJ
