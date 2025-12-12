@@ -1,2 +1,22 @@
+## 팀원
+
+이름|👑 [하종석](https://www.notion.so/boostcamp-wm/S040_-24fb9dd86abe802fab6bdf9f5ead24ef)|👑 [박현수](https://www.notion.so/boostcamp-wm/S015_-24fb9dd86abe8000a96ef4f50a888b61)| 🤖 [김재영](https://www.notion.so/boostcamp-wm/S008_-2c3b9dd86abe80a195d5c5c9b999bbbe)|🐶 [박진홍](https://www.notion.so/boostcamp-wm/S012_-24fb9dd86abe8001b757df693b8831e0)
+|---|---|---|---|---|
+|직책|UI·UX Leader|Project Leader||
+|ID|S040|S015|S008|S012
+|아바타|||<img width="128" height="256" alt="image" src="https://github.com/user-attachments/assets/fb2c5d84-cf99-423c-9c87-9262be127ea2" />|
+|MBTI|||INFP|
+
+## 그라운드 룰
+<img width="600" alt="58161" src="https://github.com/user-attachments/assets/2e31de1e-de4c-4ad2-8a3a-eef8491f9706" />
+
+
+## 다마고의 핵심 가치
+
+> 다마고의 핵심 가치는 **부담감이 적은 커플 간 상호작용**입니다. 
+
+기존 커플 앱이 일정 관리, 일기, 미션 수행 등 ‘관리·기록’에 초점을 맞춘다면, 우리는 iOS 다이나믹 아일랜드 위에 사는 작은 펫을 매개로, 커플이 앱을 따로 열지 않아도 가볍게 시그널을 주고받고, 질문·밸런스 게임에 답하며 자연스럽게 서로를 알아가도록 설계합니다.  
+즉, 상대에게 직접 무언가를 요구하는 대신, 함께 키우는 펫의 상태와 애니메이션이 관계를 대신 드러내는 구조로, 부담은 낮추고 동행감과 재미는 극대화한 커플 전용 다마고치 경험을 차별점으로 삼습니다.
+
 ## 주간 일정표
 <img width="800" alt="Untitled" src="https://github.com/user-attachments/assets/76f3b6ed-b6c5-4144-bad1-80c6a42f1fa9" />
