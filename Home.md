@@ -5,9 +5,7 @@
 |직책|UI·UX Leader|Project Leader||
 |ID|S040|S015|S008|S012
 |아바타|<img width="128" height="256" alt="image" src="https://github.com/user-attachments/assets/0365d328-31e6-4ad0-8473-1c7a5257a985" />|<img width="128" height="256" alt="avatar-c8d72daf-4a7e-4fa6-b229-6b75f4bffd5d d34d93bd-8c84-4e33-82ef-6af49ce970c9 f7064b28-6cc9-470a-b6df-679e42a8d7d3 b93675e3-5f87-44d7-8e97-d2e7d2451df0 20251010T233328Z" src="https://github.com/user-attachments/assets/b66467c5-3fa5-432b-b417-eb9e27aaa6ae" />|<img width="128" height="256" alt="image" src="https://github.com/user-attachments/assets/fb2c5d84-cf99-423c-9c87-9262be127ea2" />|<img width="128" height="256" alt="게더 노안경" src="https://github.com/user-attachments/assets/ff4e7fd9-9544-45b3-afca-18e8d40ae57c" />
-
-
-|MBTI|INTJ|ISTP|INFP|
+|MBTI|INTJ|ISTP|INFP|INTJ
 
 ## 그라운드 룰
 <img width="600" alt="58161" src="https://github.com/user-attachments/assets/2e31de1e-de4c-4ad2-8a3a-eef8491f9706" />
