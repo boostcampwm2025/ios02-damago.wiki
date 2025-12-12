@@ -10,6 +10,9 @@
 ## 그라운드 룰
 <img width="600" alt="58161" src="https://github.com/user-attachments/assets/2e31de1e-de4c-4ad2-8a3a-eef8491f9706" />
 
+## 팀 목표
+<img width="5320" alt="76464" src="https://github.com/user-attachments/assets/3e63c3cd-0eb8-4c60-a007-59e9e5b5f053" />
+
 
 ## 다마고의 핵심 가치
 
