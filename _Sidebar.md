@@ -10,6 +10,7 @@
 - [1주차 회의 결과_1](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회의-결과_1)
 - [1주차 회의 결과_2](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회의-결과_2)
 - [1주차 회의 결과_3](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회의-결과_3)
+- [다마고의 핵심 가치](https://github.com/boostcampwm2025/ios02-damago/wiki/다마고의-핵심-가치-정리)
 ## 2주차
 
 ## 3주차
