@@ -27,7 +27,6 @@
 # 🛎️ 데일리스크럼
 - [12.09.(화)](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.12.09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-
 # 🩺 팀 회고
 - [1주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회고-진행-결과)
 - [2주차 회고]()
@@ -36,6 +35,9 @@
 - [5주차 회고]()
 - [6주차 회고]()
 - [7주차 회고]()
+
+# 📑 요구 사항 정의서
+- [요구 사항 정의서](https://www.notion.so/2caa8af4eff28077960ff69a68ebfec8?source=copy_link) 
 
 # 🔭 팀 학습 공간
 <!--개인적인 딥다이브를 기록합니다-->
