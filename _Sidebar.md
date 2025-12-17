@@ -58,4 +58,6 @@
 <details>
 <summary><h2>종석</h2></summary>
 <!--한 칸 띄워야 마크다운 적용-->
+
+- [GIF 동작 방식 결정](https://github.com/boostcampwm2025/ios02-damago/wiki/GIF-%EB%8F%99%EC%9E%91-%EB%B0%A9%EC%8B%9D-%EA%B2%B0%EC%A0%95)
 </details>
