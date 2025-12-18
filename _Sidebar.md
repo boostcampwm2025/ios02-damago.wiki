@@ -17,6 +17,7 @@
 - [월요일 오후 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.12.15_오후-회의-기록)
 - [화요일 오전 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.12.16_오전-회의-기록)
 - [수요일 오전 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/25.12.17_오전-회의-기록)
+- [목요일 오후 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/25.12.18_오후-회의-기록)
 ## 3주차
 
 ## 4주차
