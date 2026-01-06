@@ -41,13 +41,17 @@
 - [7주차 회고]()
 
 # 📑 요구 사항 정의서
-- [요구 사항 정의서](https://www.notion.so/2caa8af4eff28077960ff69a68ebfec8?source=copy_link) 
+- [요구 사항 정의서](https://www.notion.so/2cee20acc2ad80319332db5703f9b402?source=copy_link) 
 
 # 🔭 팀 학습 공간
 <!--개인적인 딥다이브를 기록합니다-->
 <details>
 <summary><h2>재영</h2></summary>
 <!--한 칸 띄워야 마크다운 적용-->
+
+- [Live Activity 시작하기](https://thinkartic1107.tistory.com/34)
+- [Live Activity 업데이트하기](https://thinkartic1107.tistory.com/34)
+
 </details>
 <details>
 <summary><h2>진홍</h2></summary>
