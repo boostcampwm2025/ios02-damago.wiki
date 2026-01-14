@@ -62,6 +62,8 @@
 <details>
 <summary><h2>진홍</h2></summary>
 <!--한 칸 띄워야 마크다운 적용-->
+
+https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티에서-스크롤-또는-네비게이션-스택-사용-불가
 </details>
 <details>
 <summary><h2>현수</h2></summary>
