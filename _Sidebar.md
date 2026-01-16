@@ -42,7 +42,7 @@
 - [1주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회고-진행-결과)
 - [2주차 회고]()
 - [3주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/3주차-회고-진행-결과)
-- [4주차 회고]()
+- [4주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/4주차-회고-진행-결과)
 - [5주차 회고]()
 - [6주차 회고]()
 - [7주차 회고]()
