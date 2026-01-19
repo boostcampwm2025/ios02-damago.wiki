@@ -5,7 +5,7 @@
 - [🖌️ 그라운드 룰](https://github.com/boostcampwm2025/ios02-damago/wiki#%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🎛️ Git 컨벤션](https://github.com/boostcampwm2025/ios02-damago/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🪾 Git 브랜치 전략](https://github.com/boostcampwm2025/ios02-damago/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [📊 DB 스키마](https://dbdocs.io/wodud7992/Damago?view=relationships)
+- [📊 DB 스키마](https://dbdocs.io/boostcampios02/Damago?view=relationships)
 
 # 📃 회의록
 ## 1주차
