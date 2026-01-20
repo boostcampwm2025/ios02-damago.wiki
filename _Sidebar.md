@@ -31,6 +31,7 @@
 
 ## 5주차
 - [월요일 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.01.19_회의-기록)
+- [화요일 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.01.20_회의-기록)
 
 ## 6주차
 
