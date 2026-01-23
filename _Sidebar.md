@@ -39,6 +39,7 @@
 # 🛎️ 데일리스크럼
 - [12.09.(화)](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.12.09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [01.20.(화)](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.01.20-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [01.22.(목)](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.01.22-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 # 🩺 팀 회고
 - [1주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/1주차-회고-진행-결과)
