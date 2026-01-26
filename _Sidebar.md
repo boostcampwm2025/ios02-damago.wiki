@@ -33,7 +33,7 @@
 - [월요일 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/2025.01.19_회의-기록)
 
 ## 6주차
-
+- [월요일 오전 회의](https://github.com/boostcampwm2025/ios02-damago/wiki/2026.01.26_오전-회의-기록)
 ## 7주차
 
 # 🛎️ 데일리스크럼
