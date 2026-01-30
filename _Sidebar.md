@@ -47,7 +47,7 @@
 - [3주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/3주차-회고-진행-결과)
 - [4주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/4주차-회고-진행-결과)
 - [5주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/5주차-회고-진행-결과)
-- [6주차 회고]()
+- [6주차 회고](https://github.com/boostcampwm2025/ios02-damago/wiki/6주차-회고-진행-결과)
 - [7주차 회고]()
 
 # 📑 요구 사항 정의서
