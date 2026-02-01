@@ -60,7 +60,8 @@
 <!--한 칸 띄워야 마크다운 적용-->
 
 - [Live Activity 시작하기](https://thinkartic1107.tistory.com/34)
-- [Live Activity 업데이트하기](https://thinkartic1107.tistory.com/34)
+- [Live Activity 업데이트하기](https://thinkartic1107.tistory.com/35)
+- [[Combine] CurrentValueSubject vs PassthroughSubject](https://thinkartic1107.tistory.com/36)
 
 </details>
 <details>
