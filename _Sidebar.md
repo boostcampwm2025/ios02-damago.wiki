@@ -71,7 +71,7 @@
 <!--한 칸 띄워야 마크다운 적용-->
 
 - [라이브 액티비티에서 스크롤 불가](https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티에서-스크롤-또는-네비게이션-스택-사용-불가)
-
+- [라이브 액티비티 화면 전환 및 상호작용](https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티-화면-전환-및-상호작용)
 </details>
 <details>
 <summary><h2>현수</h2></summary>
