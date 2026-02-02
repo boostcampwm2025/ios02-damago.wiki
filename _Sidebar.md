@@ -62,6 +62,8 @@
 - [Live Activity 시작하기](https://thinkartic1107.tistory.com/34)
 - [Live Activity 업데이트하기](https://thinkartic1107.tistory.com/35)
 - [[Combine] CurrentValueSubject vs PassthroughSubject](https://thinkartic1107.tistory.com/36)
+- [Local 캐싱 전략 수립](https://github.com/boostcampwm2025/ios02-damago/wiki/SwiftData-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EC%BB%AC-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD)
+  - [Combine vs AsyncStream 의사 결정](https://github.com/boostcampwm2025/ios02-damago/wiki/SwiftData-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EC%BB%AC-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD#asyncstream-%EB%8F%84%EC%9E%85)
 
 </details>
 <details>
