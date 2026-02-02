@@ -64,6 +64,7 @@
   - [Combine vs AsyncStream 의사 결정](https://github.com/boostcampwm2025/ios02-damago/wiki/SwiftData-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EC%BB%AC-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD#asyncstream-%EB%8F%84%EC%9E%85)
 - [복잡한 애니메이션 해결을 위한 Hybrid UI 도입](https://github.com/boostcampwm2025/ios02-damago/wiki/%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%ED%95%B4%EA%B2%B0%EC%9D%84-%EC%9C%84%ED%95%B4-Hybrid-UI-%EB%8F%84%EC%9E%85)
 - [TipKit 및 UX 개선](https://github.com/boostcampwm2025/ios02-damago/wiki/TipKit-%EB%8F%84%EC%9E%85-%EB%B0%8F-UX-%EA%B0%9C%EC%84%A0)
+- [네트워크 레이어 분리](https://github.com/boostcampwm2025/ios02-damago/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%B6%84%EB%A6%AC)
 
 ## 진홍
 - [라이브 액티비티에서 스크롤 불가](https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티에서-스크롤-또는-네비게이션-스택-사용-불가)
