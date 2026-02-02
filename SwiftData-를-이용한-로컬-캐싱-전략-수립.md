@@ -3,8 +3,8 @@
 서버 비용 절감, 오프라인 사용성 개선, 그리고 추후 도입될 '지난 질문 보기(히스토리)' 기능을 대비하기 위해 로컬 데이터베이스(DB)를 도입했습니다. 본 문서에서는 SwiftData를 선택한 이유와 구체적인 구현 전략을 설명합니다.
 
 ## 관련 PR
-- [#165](https://github.com/boostcampwm2025/ios02-damago/pull/165) 
-- [#217](https://github.com/boostcampwm2025/ios02-damago/pull/217)
+- [Fallback 캐싱 #165](https://github.com/boostcampwm2025/ios02-damago/pull/165) 
+- [캐싱 전략 수정 #217](https://github.com/boostcampwm2025/ios02-damago/pull/217)
 
 ## 1. 왜 SwiftData인가?
 
