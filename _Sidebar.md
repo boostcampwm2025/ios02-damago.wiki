@@ -78,6 +78,7 @@
 - [Combine과 MVVM으로 Presentation 계층 반응형 데이터 흐름 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/Combine%EA%B3%BC-MVVM%EC%9C%BC%EB%A1%9C-Presentation-%EA%B3%84%EC%B8%B5-%EB%B0%98%EC%9D%91%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 - [DI(Dependency-Injection) 시스템 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/DI(Dependency-Injection)-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 - [Firestore 실시간 동기화로 전역 상태 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/Firestore-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%8F%99%EA%B8%B0%ED%99%94%EB%A1%9C-%EC%A0%84%EC%97%AD-%EC%83%81%ED%83%9C-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+- [Cloud Functions Region Migration](https://github.com/boostcampwm2025/ios02-damago/wiki/Cloud-Functions-%EB%A6%AC%EC%A0%84-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
 
 </details>
 <details>
