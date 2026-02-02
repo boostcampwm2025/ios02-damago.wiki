@@ -53,7 +53,8 @@
 # 📑 요구 사항 정의서
 - [요구 사항 정의서](https://www.notion.so/2cee20acc2ad80319332db5703f9b402?source=copy_link) 
 
-# 🔭 팀 학습 공간 (기술적 문제 해결 도전)
+# 🔭 팀 학습 공간
+기술적인 문제 해결 도전을 기록
 <!--개인적인 딥다이브를 기록합니다-->
 <details>
 <summary><h2>재영</h2></summary>
