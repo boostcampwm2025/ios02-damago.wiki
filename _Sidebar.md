@@ -75,7 +75,7 @@
 <summary><h2>현수</h2></summary>
 <!--한 칸 띄워야 마크다운 적용-->
 
-- [Combine과-MVVM으로-Presentation-계층-반응형-데이터-흐름-구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/Combine%EA%B3%BC-MVVM%EC%9C%BC%EB%A1%9C-Presentation-%EA%B3%84%EC%B8%B5-%EB%B0%98%EC%9D%91%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
+- [Combine과 MVVM으로 Presentation 계층 반응형 데이터 흐름 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/Combine%EA%B3%BC-MVVM%EC%9C%BC%EB%A1%9C-Presentation-%EA%B3%84%EC%B8%B5-%EB%B0%98%EC%9D%91%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 
 </details>
 <details>
