@@ -1,3 +1,6 @@
+## 관련 PR
+- [#221](https://github.com/boostcampwm2025/ios02-damago/pull/221)
+
 ## 1. 도입 배경: UIKit 애니메이션의 한계
 
 초기 구상한 가챠 애니메이션은 **[머신 흔들기 → 캡슐 등장 → 캡슐 흔들림 → 빛 효과 → 결과 공개]**의 5단계로 이루어진 복합적인 시퀀스였습니다. 이를 기존 UIKit의 `UIView.animate`나 `Core Animation`으로 구현할 경우 다음과 같은 문제가 예상되었습니다.
