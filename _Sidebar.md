@@ -55,11 +55,8 @@
 
 # 🔭 팀 학습 공간
 기술적인 문제 해결 도전을 기록
-<!--개인적인 딥다이브를 기록합니다-->
-<details>
-<summary><h2>재영</h2></summary>
-<!--한 칸 띄워야 마크다운 적용-->
 
+## 재영
 - [Live Activity 시작하기](https://thinkartic1107.tistory.com/34)
 - [Live Activity 업데이트하기](https://thinkartic1107.tistory.com/35)
 - [[Combine] CurrentValueSubject vs PassthroughSubject](https://thinkartic1107.tistory.com/36)
@@ -68,18 +65,11 @@
 - [복잡한 애니메이션 해결을 위한 Hybrid UI 도입](https://github.com/boostcampwm2025/ios02-damago/wiki/%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%ED%95%B4%EA%B2%B0%EC%9D%84-%EC%9C%84%ED%95%B4-Hybrid-UI-%EB%8F%84%EC%9E%85)
 - [TipKit 및 UX 개선](https://github.com/boostcampwm2025/ios02-damago/wiki/TipKit-%EB%8F%84%EC%9E%85-%EB%B0%8F-UX-%EA%B0%9C%EC%84%A0)
 
-</details>
-<details>
-<summary><h2>진홍</h2></summary>
-<!--한 칸 띄워야 마크다운 적용-->
-
+## 진홍
 - [라이브 액티비티에서 스크롤 불가](https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티에서-스크롤-또는-네비게이션-스택-사용-불가)
 - [라이브 액티비티 화면 전환 및 상호작용](https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티-화면-전환-및-상호작용)
-</details>
-<details>
-<summary><h2>현수</h2></summary>
-<!--한 칸 띄워야 마크다운 적용-->
 
+## 현수
 - [Combine과 MVVM으로 Presentation 계층 반응형 데이터 흐름 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/Combine%EA%B3%BC-MVVM%EC%9C%BC%EB%A1%9C-Presentation-%EA%B3%84%EC%B8%B5-%EB%B0%98%EC%9D%91%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 
 - [DI(Dependency-Injection) 시스템 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/DI(Dependency-Injection)-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
@@ -90,10 +80,5 @@
 
 - [CATransform3D로 구현하는 3D Flip Animation](https://github.com/boostcampwm2025/ios02-damago/wiki/CATransform3D%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-3D-Flip-Animation)
 
-</details>
-<details>
-<summary><h2>종석</h2></summary>
-<!--한 칸 띄워야 마크다운 적용-->
-
+## 종석
 - [GIF 동작 방식 결정](https://github.com/boostcampwm2025/ios02-damago/wiki/GIF-%EB%8F%99%EC%9E%91-%EB%B0%A9%EC%8B%9D-%EA%B2%B0%EC%A0%95)
-</details>
