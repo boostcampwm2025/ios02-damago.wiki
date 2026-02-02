@@ -53,7 +53,7 @@
 # 📑 요구 사항 정의서
 - [요구 사항 정의서](https://www.notion.so/2cee20acc2ad80319332db5703f9b402?source=copy_link) 
 
-# 🔭 팀 학습 공간
+# 🔭 팀 학습 공간 (기술적 문제 해결 도전)
 <!--개인적인 딥다이브를 기록합니다-->
 <details>
 <summary><h2>재영</h2></summary>
@@ -65,6 +65,7 @@
 - [Local 캐싱 전략 수립](https://github.com/boostcampwm2025/ios02-damago/wiki/SwiftData-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EC%BB%AC-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD)
   - [Combine vs AsyncStream 의사 결정](https://github.com/boostcampwm2025/ios02-damago/wiki/SwiftData-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A1%9C%EC%BB%AC-%EC%BA%90%EC%8B%B1-%EC%A0%84%EB%9E%B5-%EC%88%98%EB%A6%BD#asyncstream-%EB%8F%84%EC%9E%85)
 - [복잡한 애니메이션 해결을 위한 Hybrid UI 도입](https://github.com/boostcampwm2025/ios02-damago/wiki/%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%ED%95%B4%EA%B2%B0%EC%9D%84-%EC%9C%84%ED%95%B4-Hybrid-UI-%EB%8F%84%EC%9E%85)
+- [TipKit 및 UX 개선](https://github.com/boostcampwm2025/ios02-damago/wiki/TipKit-%EB%8F%84%EC%9E%85-%EB%B0%8F-UX-%EA%B0%9C%EC%84%A0)
 
 </details>
 <details>
