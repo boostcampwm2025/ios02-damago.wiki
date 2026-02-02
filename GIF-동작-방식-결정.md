@@ -14,3 +14,4 @@ UIKit에 적합한 프레임워크이기 때문에 현재 프로젝트 구조에
 `Gifu`는 외부 라이브러리였기 때문에 `UIImageView + animationImages`로 변경을 고민
 하지만 디자인 에셋을 스프라이트 시트 형태로 변경함에 따라 `SpriteKit`을 활용하기로 결정
 
+자세한 사용법은 [SpriteKit을 이용한 애니메이션](https://github.com/boostcampwm2025/ios02-damago/wiki/SpriteKit%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)에서 확인 가능
