@@ -71,6 +71,7 @@
 - [라이브 액티비티 화면 전환 및 상호작용](https://github.com/boostcampwm2025/ios02-damago/wiki/라이브-액티비티-화면-전환-및-상호작용)
 - [MainActor가 없는데 격리 경고가 발생할 때](https://github.com/boostcampwm2025/ios02-damago/wiki/MainActor를-붙이지-않았는데-MainActor-경고가-발생할-때)
 - [밸런스게임 동작 흐름도](https://github.com/boostcampwm2025/ios02-damago/wiki/밸런스-게임-동작-흐름도)
+- [커플 상호작용 리팩터링 과정](https://github.com/boostcampwm2025/ios02-damago/wiki/커플-상호작용-리팩터링-과정)
 
 ## 현수
 - [Combine과 MVVM으로 Presentation 계층 반응형 데이터 흐름 구축하기](https://github.com/boostcampwm2025/ios02-damago/wiki/Combine%EA%B3%BC-MVVM%EC%9C%BC%EB%A1%9C-Presentation-%EA%B3%84%EC%B8%B5-%EB%B0%98%EC%9D%91%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
